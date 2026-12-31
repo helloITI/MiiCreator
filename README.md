@@ -4,6 +4,12 @@ The full Mii Creator web app from [mii.nxw.pw](https://mii.nxw.pw): the editor, 
 
 The code is split into readable source files instead of one minified bundle, so you can find what you need and change it: a shader, a hat, a colour palette, a translation, a setting.
 
+<hr>
+
+*Please use https://github.com/kariyamii/MiiCreator to create your own fork of Mii Creator instead.*
+
+<hr>
+
 - **Run it locally:** [Quick start](#quick-start)
 - **Put it online:** [GitHub Pages](#deploying-to-github-pages)
 - **Change or add things:** [docs/adding-content.md](docs/adding-content.md)
