@@ -394,9 +394,26 @@ async function renderSetupPage(e, t, r, n, i, o) {
     case 0: {
       (await transitionSetupPage(o),
         kr.content.style({ overflow: "clip" }),
-        ei(new Html("h2").text(s("Welcome to <b><i>poopy</i></b> Mii Creator"))),
-        ei(new Html("span").text(s("Hi please check out my other project Haha <a href='https://helloiti.github.io/mae/index.html' target='_blank'>My Avatar Editor Website Revival</a>"))),
-        ei(new Html("b").text(s("<i>Let's get you set up and ready to go!</i>"))),);
+                ei(
+          new Html("h2").appendMany(
+            new Html("span").text(s("Welcome to ")),
+            new Html("b").append(new Html("i").text(s("poopy"))),
+            new Html("span").text(s(" Mii Creator")),
+          ),
+        ),
+        ei(
+          new Html("span").appendMany(
+            new Html("span").text(s("Hi please check out my other project Haha ")),
+            new Html("a")
+              .attr({
+                href: "https://helloiti.github.io/mae/index.html",
+                target: "_blank",
+                rel: "noopener noreferrer",
+              })
+              .text(s("My Avatar Editor Website Revival")),
+          ),
+        ),
+        ei(new Html("b").append(new Html("i").text(s("Let's get you set up and ready to go!"))))
       let a = null;
       (ei(
         createNextButton(() => {
