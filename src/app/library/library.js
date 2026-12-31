@@ -1093,14 +1093,14 @@ If you'd like to try and recover the Mii data, you can select the Miis with erro
           ),
         ),
         new Html("div").class("sidebar-credits").appendMany(
-          new Html("strong").text(translate("This site is not affiliated with Nintendo.")),
+          new Html("strong").text(translate("This site is affiliated with Poop")),
           new Html("small")
             .html(
               translate(
-                "Mii Creator %1 by kat21 (<b>%2</b>)<br>Built on %3",
+                "Mii Creator %1 by Hi (<b>%2</b>)<br>Hi %3",
                 APP_CONFIG.version.string(),
                 APP_CONFIG.version.name(),
-                "October 21, 2026 at 10:05 AM UTC",
+                "Hi",
               ),
             )
             .style({ cursor: "pointer" })
@@ -1110,9 +1110,9 @@ If you'd like to try and recover the Mii data, you can select the Miis with erro
           addButtonSounds(
             new Html("a")
               .html(
-                `<img style='height:48px' src="./assets/images/charline.png">${translate("Check out our YouTube channel!")}`,
+                `<img style='height:48px' src="./assets/images/aww.png">${translate("Check out my other project!")}`,
               )
-              .attr({ href: "https://youtube.com/@MiiCreatorREAL", target: "_blank" })
+              .attr({ href: "https://helloiti.github.io/mae/index.html", target: "_blank" })
               .styleJs({ gap: "12px", display: "flex", alignItems: "center", cursor: "pointer" }),
           ),
         ),
