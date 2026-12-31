@@ -4,6 +4,7 @@
 // Defines: CREDITS_MARKDOWN
 
 var CREDITS_MARKDOWN = `# Mii Creator
+### (Fork)
 
 (Contributors' names are shown in screen names)
 
@@ -79,7 +80,7 @@ Mii2Studio
 # Spanish Translation
 
 - David (dwyazzo90)   
-- helloT (hellot.pnid)
+- helloT ([helloT_l](https://x.com/helloT_l))
 
 # French Translation
 
@@ -117,7 +118,7 @@ Mii2Studio
 
 # Icon Design
 
-- rfguy1 (Reworked hair icons to be more accurate to their Switch 2 counterparts)
+- rf_090 (Reworked hair icons to be more accurate to their Switch 2 counterparts)
 - kat21 (UI icons)
 - tylerblu2103 (Additional hat icons)
 - objecty (Face paint icon)
@@ -129,7 +130,7 @@ Many UI icons also come from [Lucide](https://lucide.dev/).
 - raymonable (Helped with initial development for client-side rendering)    
 - MilkGalaxy (Initial inspiration for outfit system, provided many helpful suggestions and improvements during development)
 
-...And thank you for using Mii Creator! :) 
+...And thank you for using Mii Creator (Fork)! :) 
 
 ---
 `;
