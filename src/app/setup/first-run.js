@@ -414,6 +414,7 @@ async function renderSetupPage(e, t, r, n, i, o) {
           ),
         ),
         ei(new Html("b").append(new Html("i").text(s("Let's get you set up and ready to go!"))))
+       );
       let a = null;
       (ei(
         createNextButton(() => {
