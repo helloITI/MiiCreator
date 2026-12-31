@@ -394,8 +394,9 @@ async function renderSetupPage(e, t, r, n, i, o) {
     case 0: {
       (await transitionSetupPage(o),
         kr.content.style({ overflow: "clip" }),
-        ei(new Html("h2").text(s("Welcome to Mii Creator"))),
-        ei(new Html("span").text(s("Let's get you set up and ready to go!"))));
+        ei(new Html("h2").text(s("Welcome to <b><i>poopy</i></b> Mii Creator"))),
+        ei(new Html("span").text(s("Hi please check out my other project Haha <a href='https://helloiti.github.io/mae/index.html' target='_blank'>My Avatar Editor Website Revival</a>"))),
+        ei(new Html("b").text(s("<i>Let's get you set up and ready to go!</i>"))),);
       let a = null;
       (ei(
         createNextButton(() => {
@@ -404,10 +405,10 @@ async function renderSetupPage(e, t, r, n, i, o) {
       ),
         ei(
           new Html("img")
-            .attr({ src: "./assets/images/setup/charline.webp" })
+            .attr({ src: "./assets/images/setup/dr-sylveon.gif" })
             .style({
               position: "relative",
-              height: "300px",
+              height: "400px",
               "object-fit": "contain",
               "margin-bottom": "-120px",
             }),
@@ -420,7 +421,7 @@ async function renderSetupPage(e, t, r, n, i, o) {
             .on("click", async () => {
               if (
                 await Modal.prompt(
-                  s("Notice"),
+                  s("‼️ !! WARNING !! ‼️"),
                   s(`Are you sure you want to skip the tutorial?
 You can always view it again in Settings.
 
@@ -607,7 +608,7 @@ The page will reload.`),
     }
     default: {
       (await transitionSetupPage(o),
-        ei(new Html("span").text(s("Page %1 isn't complete yet, sorry :(", e + 1))),
+        ei(new Html("span").text(s("Page %1 isn't complete yet, fuck you Hahaha...", e + 1))),
         ei(bm(createBackButton(r), createNextButton(t))));
       break;
     }
