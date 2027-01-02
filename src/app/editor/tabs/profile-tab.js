@@ -1,4 +1,3 @@
-// src/app/editor/tabs/profile-tab.js
 // Editor tab: Profile (name, favourite colour, birthday...).
 //
 // Defines: HK, profileTab
@@ -108,8 +107,8 @@ function profileTab(e) {
       ),
       l(translate("Appearance")),
       a,
-      new Html("div").class("input-group").appendMany(new Html("label").text("Priority"), o),
-      new Html("div").class("input-group").appendMany(new Html("label").text("Style"), s),
+      new Html("div").class("input-group").appendMany(new Html("label").text(translate("Priority")), o),
+      new Html("div").class("input-group").appendMany(new Html("label").text(translate("Style")), s),
     ),
   ),
     createDropdown(
