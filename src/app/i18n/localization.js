@@ -8,9 +8,13 @@ if (typeof window < "u") window.localization = i18n;
 var getTranslator = () => i18n.gettext.bind(i18n);
 async function loadLanguage(e) {
   try {
-    if (e !== null) {
-      let t = await (await fetch(`/dist/lang/${e}.json`)).json();
+    if (e !== null && e !== "en") {
+      let r = await fetch(`/dist/lang/${e}.json`);
+      if (!r.ok) throw new Error(`Failed to load ${e} translations`);
+      let t = await r.json();
       (i18n.setMessages("messages", e, t), i18n.setLocale(e));
+    } else {
+      i18n.setLocale("en");
     }
     return !0;
   } catch (t) {
