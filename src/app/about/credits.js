@@ -3,8 +3,8 @@
 //
 // Defines: CREDITS_MARKDOWN
 
-var CREDITS_MARKDOWN = `# Mii Creator
-### (Fork)
+var CREDITS_MARKDOWN = `# Mii Creator (Fork)
+## :D
 
 (Contributors' names are shown in screen names)
 
