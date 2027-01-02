@@ -462,8 +462,8 @@ function openLibrary(e, t = !1, r = !1) {
       s;
     if (!t)
       ((s = new Html("div").class("library-sidebar").appendTo(o)),
-        s.append(new Html("h1").text("Mii Creator")),
-        (document.title = "Mii Creator"));
+        s.append(new Html("h1").text(translate("Mii Creator"))),
+        (document.title = translate("Mii Creator")));
     let a = new Html("div").class("library-list").appendTo(o),
       l = null;
     if (!r) l = new Html("div").class("library-list-header").appendTo(a);
@@ -541,7 +541,7 @@ function openLibrary(e, t = !1, r = !1) {
             item: `<span style='display:block;border-radius:6px;width:26px;height:26px;background-color:${FAVORITE_COLOR_GRADIENTS[Y].top}'></span>`,
           };
         }
-        new Html("h3").text("Filters").appendTo(Z);
+        new Html("h3").text(translate("Filters")).appendTo(Z);
         let he = new Html("div").class("input-group").appendTo(Z);
         (he.append(new Html("span").text(translate("Favorite Color"))),
           createDropdown(
