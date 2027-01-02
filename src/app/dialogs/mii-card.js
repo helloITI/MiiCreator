@@ -293,8 +293,8 @@ async function sce(e, t, r) {
     A = new Html("div").class("details").appendTo(g);
   m.appendMany(
     new Html("h2")
-      .append(new Html("span").text("Instructions"))
-      .append(new Html("small").class("label").text(`(for ${o})`)),
+      .append(new Html("span").text(p("Instructions")))
+      .append(new Html("small").class("label").text(`(${p("for")} ${o})`)),
   );
   let y = new Html("div").class("features-group").appendTo(m),
     x = [
@@ -623,7 +623,7 @@ async function sce(e, t, r) {
                 .class("col")
                 .appendMany(
                   new Html("span").text(nce[P]),
-                  new Html("small").class("label").text(`Row ${V.row}, column ${V.col}`),
+                  new Html("small").class("label")                  .text(p("Row %1, column %2", V.row, V.col)),
                 ),
             );
           }
@@ -636,7 +636,7 @@ async function sce(e, t, r) {
               new Html("div").class("color-box").style({ "--color": W }),
               new Html("div")
                 .class("col")
-                .appendMany(new Html("small").class("label").text(`Row ${V.row}, column ${V.col}`)),
+                .appendMany(new Html("small").class("label").text(p("Row %1, column %2", V.row, V.col))),
             );
           }
           if (ae) {
@@ -837,18 +837,18 @@ async function sce(e, t, r) {
     let R = await exportMiiFile(C, "switch");
     ((R.style.width = "180px"), (R.style.height = "180px"));
     let B = new Html("div").class("ref-qrs").style({ margin: "auto" }).appendTo(A);
-    (B.append(new Html("span").class("label").text("Switch 2 QR")),
+    (B.append(new Html("span").class("label").text(v("Switch 2 QR"))),
       B.append(new Html("div").class("ref-qr").class("small").append(R)));
   } else {
     let C = await exportMiiFile(r.originalMii ?? t, "miic");
     ((C.style.width = "196px"), (C.style.height = "196px"));
     let R = new Html("div").class("ref-qrs").style({ margin: "auto" }).appendTo(A);
-    (R.append(new Html("span").class("label").text("Mii Creator QR")),
+    (    R.append(new Html("span").class("label").text(v("Mii Creator QR"))),
       R.append(new Html("div").class("ref-qr").class("small").append(C)));
   }
   let T = new Html("div").class("sect3").appendTo(A).html(XH);
   if (r.hasRefCard)
-    T.prepend(new Html("span").text("See the reference card for posed reference and more!"));
+    T.prepend(new Html("span").text(v("See the reference card for posed reference and more!")));
   (T.append(
     new Html("small").style({ "text-align": "center" }).text(`Made with mii.nxw.pw
 ${APP_CONFIG.version.string()}`),
@@ -1004,7 +1004,7 @@ async function createReferenceSheet(e, t, r) {
     S = new Html("div").class("ref-info").appendTo(w),
     E = new Html("div")
       .class("ref-info-top")
-      .append(new Html("span").text(t.nickname + " ").append(new Html("small").text("(Reference Card)")));
+      .append(new Html("span").text(t.nickname + " ").append(new Html("small").text(v("(Reference Card)"))));
   S.append(E);
   let T = new Html("div").class("ref-info-top-colors"),
     M = (re) => "rgb(" + re.map((le) => le * 255).join(",") + ")",
@@ -1110,7 +1110,7 @@ async function createReferenceSheet(e, t, r) {
             color: "var(--label)",
             width: "max-content",
           })
-          .text(`${i.height} units`),
+          .text(v("%1 units", i.height)),
       ),
   ),
     R.appendMany(L(m, "Front"), L(A, "Left"), L(x, "Back"), L(y, "Right")));
@@ -1125,7 +1125,7 @@ ${APP_CONFIG.version.string()}`),
     de = new Html("div")
       .class("ref-info-bottom-expressions")
       .appendMany(
-        new Html("div").class("label").text("Expressions"),
+        new Html("div").class("label").text(v("Expressions")),
         Q.append(
           b.reduce(
             (re, le) => (re.append(new Html("img").attr({ src: le, alt: "Expression" })), re),
@@ -1152,7 +1152,7 @@ ${APP_CONFIG.version.string()}`),
                   "white-space": "nowrap",
                   color: "var(--label)",
                 })
-                .text("(Hatless)"),
+                .text(v("(Hatless)")),
             ),
         ),
     );
@@ -1205,7 +1205,7 @@ ${APP_CONFIG.version.string()}`),
         new Html("div")
           .class("char-misc")
           .appendMany(
-            new Html("span").text("Fav. Color:"),
+            new Html("span").text(v("Fav. Color:")),
             new Html("div").class("color-box").style({ "--color": FAVORITE_COLOR_GRADIENTS[t.favoriteColor % 12].top }),
             new Html("span").text(rce[t.favoriteColor % 12]),
           ),
@@ -1213,14 +1213,14 @@ ${APP_CONFIG.version.string()}`),
       .appendTo(oe),
     r.tags.length > 0)
   ) {
-    let re = new Html("div").class("tag-section").text("Tags:").appendTo(oe);
+    let re = new Html("div").class("tag-section").text(v("Tags:")).appendTo(oe);
     for (let le of r.tags) re.append(new Html("span").class("tag").text(le));
   }
   if (r.description)
     new Html("div")
       .class("sect2")
       .appendTo(oe)
-      .append(new Html("span").text("Description:"))
+      .append(new Html("span").text(v("Description:")))
       .append(new Html("div").class("char-description").text(r.description));
   if (r.posedImage)
     await new Promise((re, le) => {
@@ -1242,13 +1242,13 @@ ${APP_CONFIG.version.string()}`),
       le = await exportMiiFile(t, "miic");
     ((le.style.width = "147px"),
       (le.style.height = "147px"),
-      re.append(new Html("span").class("label").text("Mii Creator QR")),
+      re.append(new Html("span").class("label").text(v("Mii Creator QR"))),
       re.append(new Html("div").class("ref-qr").class("small").append(le)));
   }
   (new Html("div")
     .class("sect3")
     .appendTo(oe)
-    .prepend(new Html("span").text("See the instruction card for QR code and more!")),
+    .prepend(new Html("span").text(v("See the instruction card for QR code and more!"))),
     _.style({ position: "fixed", top: "0", left: "0", "z-index": "-1" }),
     document.body.appendChild(_.elm));
   let he = await d9.toBlob(_.elm);

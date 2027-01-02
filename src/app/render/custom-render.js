@@ -765,20 +765,20 @@ Please use a Chromium-based browser for the best experience.`,
     }
     let ue = new Html("button")
         .classOn("primary")
-        .text("Transparent")
+        .text(translate("Transparent"))
         .on("pointerup", () => {
           ((re = !1), le());
         }),
-      I = new Html("button").text("Green").on("pointerup", () => {
+      I = new Html("button").text(translate("Green")).on("pointerup", () => {
         ((re = "green"), le());
       }),
-      N = new Html("button").text("Blue").on("pointerup", () => {
+      N = new Html("button").text(translate("Blue")).on("pointerup", () => {
         ((re = "blue"), le());
       }),
-      Y = new Html("button").text("White").on("pointerup", () => {
+      Y = new Html("button").text(translate("White")).on("pointerup", () => {
         ((re = "white"), le());
       }),
-      P = new Html("button").text("Black").on("pointerup", () => {
+      P = new Html("button").text(translate("Black")).on("pointerup", () => {
         ((re = "black"), le());
       }),
       H = new Html("button")
@@ -789,7 +789,7 @@ Please use a Chromium-based browser for the best experience.`,
             .on("change", (xe) => {
               ((re = xe.target.value), le());
             }),
-          new Html("label").attr({ for: "crc" }).text("Custom"),
+          new Html("label").attr({ for: "crc" }).text(translate("Custom")),
         )
         .on("click", (xe) => {
           var pe = xe.target.querySelector("input");

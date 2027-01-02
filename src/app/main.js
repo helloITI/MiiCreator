@@ -85,10 +85,10 @@ Loading will not continue.`,
             new Html("span").html(
               `If the error persists, please report this to the developer <a href="mailto:datkat21.yt@gmail.com">kat21's e-mail</a>!`,
             ),
-            new Html("span").text("Or, you can try to reset your settings."),
+            new Html("span").text(translate("Or, you can try to reset your settings.")),
             new Html("button")
               .class("danger")
-              .text("Reset Settings")
+              .text(translate("Reset Settings"))
               .on("click", async () => {
                 if (
                   !(await Modal.prompt(

@@ -57,7 +57,7 @@ var eb = null,
                 n.elm.disabled = !0;
               }),
                 e.prepend(
-                  new Html("span").text("You can't set a Personal Mii when logged in as a guest."),
+                  new Html("span").text(translate("You can't set a Personal Mii when logged in as a guest.")),
                 ));
               return;
             }

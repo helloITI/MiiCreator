@@ -33,7 +33,7 @@ function fce(e) {
     o.appendMany(
       new Html("div")
         .class("tab-list-detached")
-        .append(new Html("div").class("tab", "tab-rectangle", "active").text("Variants")),
+        .append(new Html("div").class("tab", "tab-rectangle", "active").text(translate("Variants"))),
       s,
     );
     let l = getAccessoryVariantNames()[i];
