@@ -1,4 +1,3 @@
-// src/app/editor/tabs/outfit-tab.js
 // Editor tab: Outfit.
 //
 // Defines: mce, outfitTab
@@ -91,7 +90,7 @@ function mce(e) {
     c.appendMany(
       new Html("div")
         .class("tab-list-detached")
-        .append(new Html("div").class("tab", "tab-rectangle", "active").text("Variants")),
+        .append(new Html("div").class("tab", "tab-rectangle", "active").text(translate("Variants"))),
       u,
     );
     let h = getOutfitVariantNames()[o];
