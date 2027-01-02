@@ -11,8 +11,10 @@
 //   app/ui/modal.js: Modal
 //   app/ui/notify.js: Notify
 //   app/settings/settings.js: getSetting
+//   app/i18n/localization.js: getTranslator
 
 var ov = globalThis.crypto.subtle;
+var qrTranslate = getTranslator();
 class AesCcm {
   static BlockLength = 16;
   constructor(e) {
@@ -225,7 +227,13 @@ function n9(e) {
     e += `
 Check your browser settings and make sure it isn't disabled.
 If you don't have a camera, you can disable the option in Mii Creator settings.`;
-  var t = Modal.modal("QR Scanner Error", e, "body", { text: "Cancel" }, { text: "OK" });
+  var t = Modal.modal(
+    qrTranslate("QR Scanner Error"),
+    e,
+    "body",
+    { text: "Cancel" },
+    { text: qrTranslate("OK") },
+  );
   t.qs(".modal-content").styleJs({ minWidth: "360px" });
 }
 function decodeMiiQRHeader(e) {

@@ -1294,9 +1294,9 @@ Images saved via this feature will use your chosen site theme, so customize it t
 Which console do you want to create instructions for?`),
     "body",
     { text: "Cancel", id: !1 },
-    { text: "Wii", id: 0 },
-    { text: "3DS/Wii U", id: 1 },
-    { text: "Switch/Switch 2" },
+    { text: t("Wii"), id: 0 },
+    { text: t("3DS/Wii U"), id: 1 },
+    { text: t("Switch/Switch 2") },
   );
   if (r === !1) return;
   let n = e,
@@ -1352,7 +1352,7 @@ This includes more details, such as a turnaround, expressions and more.`),
         t("Notice"),
         t(`Please input the description for the Mii.
 If you cancel or leave it blank, a description will not be added.`),
-        "Description",
+        t("Description"),
         "body",
         !1,
         void 0,
@@ -1362,8 +1362,7 @@ If you cancel or leave it blank, a description will not be added.`),
     }
     let u = await openChoiceDialog(
       t("Notice"),
-      `Please choose up to two tags to add to this Mii.
-This will only show on the reference card.`,
+      `${t("Please choose up to two tags to add to this Mii.")}\n${t("This will only show on the reference card.")}`,
       oce,
     );
     o.tags = u;

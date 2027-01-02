@@ -49,7 +49,7 @@ async function main() {
         translate("Mii Creator has lost connection to the server. Click OK to reload."),
         "body",
         {
-          text: "OK",
+          text: translate("OK"),
           callback(h) {
             location.reload();
           },
@@ -74,16 +74,18 @@ async function main() {
     getFFLResourcesPromise().catch((h) => {
       throw (
         Modal.modal(
-          "Error",
-          `Oops, an error occurred when loading Mii Creator..
+          translate("Error"),
+          translate(`Oops, an error occurred when loading Mii Creator..
 
-Loading will not continue.`,
+Loading will not continue.`),
         )
           .qs(".modal-body")
           .appendMany(
             new Html("pre").style({ margin: "0", overflow: "auto", padding: "20px 0" }).text(h.stack),
             new Html("span").html(
-              `If the error persists, please report this to the developer <a href="mailto:datkat21@gmail.com">kat21's e-mail</a>!`,
+              translate(
+                `If the error persists, please report this to the developer <a href="mailto:datkat21@gmail.com">kat21's e-mail</a>!`,
+              ),
             ),
             new Html("span").text(translate("Or, you can try to reset your settings.")),
             new Html("button")
@@ -313,7 +315,7 @@ Loading will not continue.`,
             translate("You can now close this tab, or continue using Mii Creator."),
             "body",
             {
-              text: "Visit my Mii Library",
+              text: translate("Visit my Mii Library"),
               callback(p) {
                 openLibrary();
               },
