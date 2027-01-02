@@ -847,7 +847,6 @@
   "ticks lower": "crans plus bas",
   "This Mii has custom features.\nYou can choose to export either as a Mii Creator-compatible QR code,\nor a Switch 2-compatible QR code for console support.": "Ce Mii possède des fonctions personnalisées.\nVous pouvez choisir d’exporter un code QR compatible avec Mii Creator,\nou un code QR compatible avec Switch 2 pour une utilisation sur console.",
   "Choose QR export type": "Choisir le type d’exportation QR",
-  "Get Mii instructions": "Obtenir les instructions du Mii",
   "Tomodachi Life QR Code": "Code QR Tomodachi Life",
   "Switch 2 QR Code": "Code QR Switch 2",
   "You can't use accessories with this body type": "Vous ne pouvez pas utiliser d'accessoires avec ce type de corps",
@@ -878,5 +877,15 @@
   "(Reference Card)": "(Fiche de référence)",
   "Switch 2 QR": "QR Switch 2",
   "Mii Creator QR": "QR Mii Creator",
-  "Transparent": "Transparent"
+  "Transparent": "Transparent",
+  "Animal & Creature": "Animaux et créatures",
+  "Memes & Internet": "Mèmes et Internet",
+  "This will only show on the reference card.": "Cela apparaîtra uniquement sur la fiche de référence.",
+  "Description": "Description",
+  "QR Scanner Error": "Erreur du lecteur de code QR",
+  "We couldn't save the GIF. Please try again later.": "Impossible d’enregistrer le GIF. Veuillez réessayer plus tard.",
+  "Do you want to choose this Mii?": "Voulez-vous choisir ce Mii ?",
+  "Visit my Mii Library": "Voir ma bibliothèque de Mii",
+  "Oops, an error occurred when loading Mii Creator..\n\nLoading will not continue.": "Oups, une erreur s’est produite lors du chargement de Mii Creator..\n\nLe chargement ne continuera pas.",
+  "If the error persists, please report this to the developer <a href=\"mailto:datkat21.yt@gmail.com\">kat21's e-mail</a>!": "Si le problème persiste, veuillez le signaler au développeur <a href=\"mailto:datkat21.yt@gmail.com\">par e-mail à kat21</a> !"
 }

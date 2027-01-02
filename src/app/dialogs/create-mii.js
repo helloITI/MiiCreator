@@ -54,7 +54,7 @@ var openCreateMiiDialog = () => {
             },
           },
           {
-            text: "Confirm",
+            text: translate("Confirm"),
             callback() {
               openLibrary();
             },

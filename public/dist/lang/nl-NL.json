@@ -836,7 +836,6 @@
   "ticks lower": "stappen lager",
   "This Mii has custom features.\nYou can choose to export either as a Mii Creator-compatible QR code,\nor a Switch 2-compatible QR code for console support.": "Deze Mii heeft aangepaste functies.\nJe kunt kiezen voor een QR-code die compatibel is met Mii Creator,\nof een QR-code die compatibel is met Switch 2 voor gebruik op de console.",
   "Choose QR export type": "Kies QR-exporttype",
-  "Get Mii instructions": "Krijg Mii-instructies",
   "Tomodachi Life QR Code": "Tomodachi Life-QR-code",
   "Switch 2 QR Code": "Switch 2-QR-code",
   "You can't use accessories with this body type": "Je kunt geen accessoires gebruiken met dit lichaamstype",
@@ -878,5 +877,15 @@
   "Mii Creator QR": "Mii Creator-QR",
   "Transparent": "Transparant",
   "Wii Fit": "Wii Fit",
-  "Wii Party": "Wii Party"
+  "Wii Party": "Wii Party",
+  "Animal & Creature": "Dieren en wezens",
+  "Memes & Internet": "Memes en internet",
+  "This will only show on the reference card.": "Dit is alleen zichtbaar op de referentiekaart.",
+  "Description": "Beschrijving",
+  "QR Scanner Error": "Fout bij QR-scannen",
+  "We couldn't save the GIF. Please try again later.": "De GIF kon niet worden opgeslagen. Probeer het later opnieuw.",
+  "Do you want to choose this Mii?": "Wil je deze Mii kiezen?",
+  "Visit my Mii Library": "Naar mijn Mii-bibliotheek",
+  "Oops, an error occurred when loading Mii Creator..\n\nLoading will not continue.": "Oeps, er is een fout opgetreden bij het laden van Mii Creator..\n\nHet laden wordt niet voortgezet.",
+  "If the error persists, please report this to the developer <a href=\"mailto:datkat21.yt@gmail.com\">kat21's e-mail</a>!": "Blijft de fout optreden? Meld dit dan bij de ontwikkelaar via <a href=\"mailto:datkat21.yt@gmail.com\">e-mail aan kat21</a>!"
 }

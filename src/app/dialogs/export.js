@@ -742,7 +742,7 @@ async function openChoiceDialog(e, t, r, n = 2) {
           else (h.classOff("active"), f.style({ display: "none" }));
         },
         d = u,
-        h = new Html("div").class("chip").text(r[u]),
+        h =         new Html("div").class("chip").text(i(r[u])),
         f = new Html("span").html(tce).appendTo(h).style({ display: "none" });
       (h.on("click", () => {
         let g = o.filter(Boolean).length;

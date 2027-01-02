@@ -516,7 +516,7 @@ Please use a Chromium-based browser for the best experience.`,
               );
             else throw Error("Unexpected empty gif output.");
           } catch (zi) {
-            Modal.alert(translate("Error"), "We couldn't save the GIF. Please try again later.");
+            Modal.alert(translate("Error"), translate("We couldn't save the GIF. Please try again later."));
           }
         } else {
           let Ur = new WebGLRenderTarget_2(pe, Ue, { format: fk, type: hk, depthBuffer: !0, stencilBuffer: !1 }),
@@ -577,7 +577,11 @@ Please use a Chromium-based browser for the best experience.`,
               new Blob([Je.buffer], { type: "image/gif" }),
               translate("%1_custom_render_%2.gif", e.nickname, /*@__PURE__*/ new Date().toJSON()),
             );
-          else Modal.alert("Error", "We couldn't save the GIF. Please try again later.");
+          else
+            Modal.alert(
+              translate("Error"),
+              translate("We couldn't save the GIF. Please try again later."),
+            );
         }
       } catch (Ur) {
         await Modal.alert(translate("Error"), "An unexpected error occurred while exporting.");
@@ -682,7 +686,7 @@ Please use a Chromium-based browser for the best experience.`,
       setTimeout(() => {
         closeModal(l);
       }, 500));
-    let de = Modal.modal("Custom Render", "", "body", {
+    let de = Modal.modal(translate("Custom Render"), "", "body", {
         text: "Cancel",
         canClose() {
           if (r) {

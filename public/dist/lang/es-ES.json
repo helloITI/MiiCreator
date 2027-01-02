@@ -777,7 +777,7 @@
   "Hi please check out my other project Haha ": "¡Hola! Échale un vistazo a mi otro proyecto Jaja ",
   "My Avatar Editor Website Revival": "Relanzamiento de My Avatar Editor",
   "Skip Tutorial": "Saltar tutorial",
-  "Get Mii Instructions": "Obten instrucciones para Mii",
+  "Get Mii Instructions": "Obtén instrucciones para el Mii",
   "None": "Ninguno",
   "Export high-quality GIF (slow)": "Exportar GIF de alta calidad (lento)",
   "Replay Tutorial": "Repetir tutorial",
@@ -841,7 +841,6 @@
   "ticks lower": "más bajo",
   "This Mii has custom features.\nYou can choose to export either as a Mii Creator-compatible QR code,\nor a Switch 2-compatible QR code for console support.": "Este Mii tiene funciones personalizadas.\nPuedes elegir exportar un código QR compatible con Mii Creator,\no un código QR compatible con Switch 2 para usarlo en la consola.",
   "Choose QR export type": "Elegir tipo de exportación QR",
-  "Get Mii instructions": "Obtener instrucciones del Mii",
   "Tomodachi Life QR Code": "Código QR de Tomodachi Life",
   "Switch 2 QR Code": "Código QR de Switch 2",
   "You can't use accessories with this body type": "No puedes usar accesorios con este tipo de cuerpo",
@@ -882,5 +881,15 @@
   "Mii Creator QR": "QR de Mii Creator",
   "Transparent": "Transparente",
   "Wii Fit": "Wii Fit",
-  "Wii Party": "Wii Party"
+  "Wii Party": "Wii Party",
+  "Animal & Creature": "Animales y criaturas",
+  "Memes & Internet": "Memes e Internet",
+  "This will only show on the reference card.": "Esto solo aparecerá en la tarjeta de referencia.",
+  "Description": "Descripción",
+  "QR Scanner Error": "Error del escáner QR",
+  "We couldn't save the GIF. Please try again later.": "No se pudo guardar el GIF. Inténtalo de nuevo más tarde.",
+  "Do you want to choose this Mii?": "¿Quieres elegir este Mii?",
+  "Visit my Mii Library": "Visitar mi biblioteca de Miis",
+  "Oops, an error occurred when loading Mii Creator..\n\nLoading will not continue.": "Vaya, se produjo un error al cargar Mii Creator..\n\nLa carga no continuará.",
+  "If the error persists, please report this to the developer <a href=\"mailto:datkat21.yt@gmail.com\">kat21's e-mail</a>!": "Si el error persiste, informa al desarrollador por <a href=\"mailto:datkat21.yt@gmail.com\">correo electrónico a kat21</a>."
 }
