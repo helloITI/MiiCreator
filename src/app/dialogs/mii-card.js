@@ -622,7 +622,7 @@ async function sce(e, t, r) {
               new Html("div")
                 .class("col")
                 .appendMany(
-                  new Html("span").text(nce[P]),
+                  new Html("span").text(p(nce[P])),
                   new Html("small").class("label")                  .text(p("Row %1, column %2", V.row, V.col)),
                 ),
             );
@@ -850,7 +850,7 @@ async function sce(e, t, r) {
   if (r.hasRefCard)
     T.prepend(new Html("span").text(v("See the reference card for posed reference and more!")));
   (T.append(
-    new Html("small").style({ "text-align": "center" }).text(`Made with mii.nxw.pw
+    new Html("small").style({ "text-align": "center" }).text(`${p("Made with Mii Creator")}
 ${APP_CONFIG.version.string()}`),
   ),
     document.body.appendChild(g.elm),
@@ -1038,11 +1038,11 @@ async function createReferenceSheet(e, t, r) {
       if (re.texType)
         switch (re.texType) {
           case 1:
-            C.push({ name: "Hat", colors: [M(t.getHatPrimaryColor())] });
+            C.push({ name: v("Hat"), colors: [M(t.getHatPrimaryColor())] });
             break;
           case 2:
             C.push({
-              name: "Hat",
+              name: v("Hat"),
               colors: [
                 M(t.getHatPrimaryColor()),
                 M(t.getHatSecondaryColor()),
@@ -1055,10 +1055,10 @@ async function createReferenceSheet(e, t, r) {
   }
   if (t.outfitType > -1)
     C.push({
-      name: "Outfit",
+      name: v("Outfit"),
       colors: [M(t.getShirtColor()), M(t.getPantsColor()), M(t.getShoesColor())],
     });
-  else C.push({ name: "Outfit", colors: [M(t.getShirtColor()), M(t.getPantsColor())] });
+  else C.push({ name: v("Outfit"), colors: [M(t.getShirtColor()), M(t.getPantsColor())] });
   for (let re of C) {
     let le = new Html("div").class("ref-info-top-color"),
       ue = new Html("small").text(re.name);
@@ -1113,11 +1113,11 @@ async function createReferenceSheet(e, t, r) {
           .text(v("%1 units", i.height)),
       ),
   ),
-    R.appendMany(L(m, "Front"), L(A, "Left"), L(x, "Back"), L(y, "Right")));
+    R.appendMany(L(m, v("Front")), L(A, v("Left")), L(x, v("Back")), L(y, v("Right"))));
   let X = new Html("div").class("ref-info-bottom").appendTo(S),
     G = new Html("div").class("ref-info-bottom-credit").html(XH);
   (G.append(
-    new Html("small").style({ "text-align": "center" }).text(`Made with mii.nxw.pw
+    new Html("small").style({ "text-align": "center" }).text(`${v("Made with Mii Creator")}
 ${APP_CONFIG.version.string()}`),
   ),
     X.append(G));
@@ -1128,7 +1128,7 @@ ${APP_CONFIG.version.string()}`),
         new Html("div").class("label").text(v("Expressions")),
         Q.append(
           b.reduce(
-            (re, le) => (re.append(new Html("img").attr({ src: le, alt: "Expression" })), re),
+            (re, le) => (re.append(new Html("img").attr({ src: le, alt: v("Expression") })), re),
             new Html("div").class("ref-info-bottom-expression"),
           ),
         ),
@@ -1207,7 +1207,7 @@ ${APP_CONFIG.version.string()}`),
           .appendMany(
             new Html("span").text(v("Fav. Color:")),
             new Html("div").class("color-box").style({ "--color": FAVORITE_COLOR_GRADIENTS[t.favoriteColor % 12].top }),
-            new Html("span").text(rce[t.favoriteColor % 12]),
+            new Html("span").text(v(rce[t.favoriteColor % 12])),
           ),
       )
       .appendTo(oe),
