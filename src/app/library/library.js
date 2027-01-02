@@ -460,10 +460,10 @@ function openLibrary(e, t = !1, r = !1) {
     refreshLibrary = i;
     let o = new Html("div").class("mii-library").appendTo("body"),
       s;
-    if (!t)
-      ((s = new Html("div").class("library-sidebar").appendTo(o)),
-        s.append(new Html("h1").text(translate("Mii Creator"))),
-        (document.title = translate("Mii Creator")));
+    if (!t) {
+      s = new Html("div").class("library-sidebar").appendTo(o);
+      s.append(new Html("h1").text(translate("Mii Creator")));
+    }
     let a = new Html("div").class("library-list").appendTo(o),
       l = null;
     if (!r) l = new Html("div").class("library-list-header").appendTo(a);
@@ -1068,7 +1068,10 @@ If you'd like to try and recover the Mii data, you can select the Miis with erro
                 .text(translate("Credits"))
                 .prepend(new Html("span").style({ display: "inline-flex" }).html(SVG_ICONS.main_menu_credits))
                 .on("click", async () => {
-                  let G = new Html("div").html(await jB(CREDITS_MARKDOWN, { renderer: rG }));
+                  let markdown = CREDITS_MARKDOWN.split("\n")
+                    .map((line) => (line ? translate(line) : line))
+                    .join("\n");
+                  let G = new Html("div").html(await jB(markdown, { renderer: rG }));
                   Modal.modal(
                     translate("Credits"),
                     G,

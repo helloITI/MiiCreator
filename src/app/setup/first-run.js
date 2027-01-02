@@ -192,7 +192,7 @@ Use Mii Creator’s custom features to stand out and be yourself!`),
   ) {
     case 0: {
       let t = await chooseNewMiiStyle(!0);
-      if (!t.id) return alert("Something went wrong, please try again later");
+      if (!t.id) return alert(getTranslator()("Something went wrong, please try again later"));
       await fetch("/api/personal_mii", {
         body: JSON.stringify({ id: t.id }),
         method: "POST",
@@ -452,7 +452,7 @@ The page will reload.`),
                 (localforage.default.setItem("settings_tutorialClear", !0), location.reload());
             })),
             ei(a));
-        }, 550));
+        }, 1000));
       break;
     }
     case 1: {
