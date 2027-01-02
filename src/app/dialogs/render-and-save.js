@@ -161,7 +161,7 @@ but works on console`),
         disabled: n,
       },
       {
-        text: translate("Get Mii instructions"),
+        text: translate("Get Mii Instructions"),
         async callback() {
           jH(t);
         },

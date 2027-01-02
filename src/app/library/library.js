@@ -886,7 +886,7 @@ function openLibrary(e, t = !1, r = !1) {
             }
             let he = Modal.modal(
                 de.nickname,
-                "Do you want to choose this Mii?",
+                translate("Do you want to choose this Mii?"),
                 "body",
                 {
                   text: translate("Select"),
